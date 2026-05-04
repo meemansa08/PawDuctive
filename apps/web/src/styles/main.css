@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender: #f1ebff;
+  --color-mint: #dff8ea;
+  --color-babyBlue: #e3f3ff;
+  --color-softPink: #ffe6f3;
+  --color-warmCream: #fffdf2;
+  --color-sunYellow: #fff1b8;
+  --color-navyText: #19264a;
+
+  --shadow-soft: 0 9px 0 rgba(25, 38, 74, 0.14);
+  --shadow-glow: 0 0 0 4px rgba(238, 230, 255, 0.7);
+
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+
+  --breakpoint-xs: 360px;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: Fredoka, "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  color: #1E2340;
+  background: linear-gradient(180deg, #fffdf6 0%, #f6fff6 50%, #f8fcff 100%);
+}
+
+#root {
+  min-height: 100%;
+}
+
+.paw-card {
+  border: 4px solid #19264a;
+  border-radius: 28px;
+  background: #fffefb;
+  box-shadow: 0 8px 0 rgba(25, 38, 74, 0.14);
+}
+
+.paw-pill {
+  border: 4px solid #19264a;
+  border-radius: 999px;
+}
+
